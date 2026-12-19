@@ -43,7 +43,7 @@ Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
 ### 1. Hook Not Triggering / Hook 未触发
 
 **Symptoms / 症状:**
-- No session state injected before MCP calls
+- No session file created on the first matching MCP call
 - `sessions.json` not being read
 
 **Solutions / 解决方案:**

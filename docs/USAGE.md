@@ -12,13 +12,13 @@ claude-session-sync 帮助在 Codex 和 Gemini MCP 的多模型协作会话中�
 
 ### How It Works / 工作原理
 
-1. **Before each MCP call** / 每次 MCP 调用前
+1. **Before each matching MCP call** / 每次调用匹配的 MCP 工具前
    - The PreToolUse hook triggers
    - It auto-creates `.claude/sessions.json` if missing
-   - Session state is injected into the context
+   - It validates JSON syntax and prints the file to stdout
 
 2. **After MCP returns** / MCP 返回后
-   - Claude should update sessions.json with the new SESSION_ID
+   - Save the returned SESSION_ID manually or with the skill
    - This ensures the next call has the correct context
 
 ### Zero Configuration / 零配置
@@ -119,14 +119,14 @@ See [TROUBLESHOOTING.md](./TROUBLESHOOTING.md) for common issues.
    }
    ```
 
-2. Call Codex/Gemini - session state will be injected
+2. Call Codex or Gemini. The hook prints the project file before the call.
 
 3. After the call, update with the returned SESSION_ID
 
 ### Resuming Work / 恢复工作
 
 1. Check sessions.json for your task's SESSION_ID
-2. The hook automatically injects the full sessions.json content into context before each MCP call
+2. Choose the field for the service you are calling. The hook does not modify tool arguments.
 3. Pass the SESSION_ID to your next MCP call to resume the prior conversation
 
 ---
