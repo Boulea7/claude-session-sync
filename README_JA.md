@@ -8,7 +8,7 @@
 
 ## インストール
 
-[Codex MCP](https://github.com/GuDaStudio/codexmcp) と [Gemini MCP](https://github.com/GuDaStudio/geminimcp) の少なくとも一方を設定します。macOS と Linux のインストーラーには [jq](https://stedolan.github.io/jq/)（`brew install jq` または `apt install jq`）が必要です。Windows では [Git for Windows](https://git-scm.com/downloads/win) をインストールし、Git Bash から `jq` または `python3` を実行できるようにします。
+[Codex MCP](https://github.com/GuDaStudio/codexmcp) と [Gemini MCP](https://github.com/GuDaStudio/geminimcp) の少なくとも一方を設定します。macOS と Linux のインストーラーには [jq](https://jqlang.org/)（`brew install jq` または `apt install jq`）が必要です。Windows では [Git for Windows](https://git-scm.com/downloads/win) をインストールし、Git Bash から `jq` または `python3` を実行できるようにします。
 
 Claude Code に「https://github.com/Boulea7/claude-session-sync のフックを確認してインストールして」と依頼するか、リポジトリをクローンしてお使いの環境に合うコマンドを実行します。
 

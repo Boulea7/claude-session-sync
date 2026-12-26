@@ -8,9 +8,9 @@ Keep separate Codex and Gemini session IDs for each task in [Claude Code](https:
 
 ## Install
 
-Configure [Codex MCP](https://github.com/GuDaStudio/codexmcp), [Gemini MCP](https://github.com/GuDaStudio/geminimcp) or both. The macOS and Linux installer requires [jq](https://stedolan.github.io/jq/) (`brew install jq` or `apt install jq`). On Windows, install [Git for Windows](https://git-scm.com/downloads/win) and make sure Git Bash can find `jq` or `python3`.
+Configure [Codex MCP](https://github.com/GuDaStudio/codexmcp), [Gemini MCP](https://github.com/GuDaStudio/geminimcp) or both. The macOS and Linux installer requires [jq](https://jqlang.org/) (`brew install jq` or `apt install jq`). On Windows, install [Git for Windows](https://git-scm.com/downloads/win) and make sure Git Bash can find `jq` or `python3`.
 
-Ask Claude Code to “Review and install the hook from https://github.com/Boulea7/claude-session-sync” or clone the repository and run the install command for your platform.
+Ask Claude Code to “Review and install the hook from <https://github.com/Boulea7/claude-session-sync>” or clone the repository and run the install command for your platform.
 
 ```sh
 git clone https://github.com/Boulea7/claude-session-sync.git

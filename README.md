@@ -8,7 +8,7 @@
 
 ## 安装
 
-先配置 [Codex MCP](https://github.com/GuDaStudio/codexmcp) 或 [Gemini MCP](https://github.com/GuDaStudio/geminimcp)，二者可同时使用。macOS 和 Linux 的安装脚本需要 [jq](https://stedolan.github.io/jq/)（`brew install jq` 或 `apt install jq`）。Windows 需要 [Git for Windows](https://git-scm.com/downloads/win)，并确保 Git Bash 能找到 `jq` 或 `python3`。
+先配置 [Codex MCP](https://github.com/GuDaStudio/codexmcp) 或 [Gemini MCP](https://github.com/GuDaStudio/geminimcp)，二者可同时使用。macOS 和 Linux 的安装脚本需要 [jq](https://jqlang.org/)（`brew install jq` 或 `apt install jq`）。Windows 需要 [Git for Windows](https://git-scm.com/downloads/win)，并确保 Git Bash 能找到 `jq` 或 `python3`。
 
 可以直接告诉 Claude Code「请检查并安装 https://github.com/Boulea7/claude-session-sync 中的钩子」，也可手动克隆后按平台运行安装命令。
 

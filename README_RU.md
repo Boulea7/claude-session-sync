@@ -8,7 +8,7 @@
 
 ## Установка
 
-Настройте [Codex MCP](https://github.com/GuDaStudio/codexmcp), [Gemini MCP](https://github.com/GuDaStudio/geminimcp) или оба сервиса. Для установки в macOS и Linux нужен [jq](https://stedolan.github.io/jq/) (`brew install jq` или `apt install jq`). В Windows установите [Git for Windows](https://git-scm.com/downloads/win) и убедитесь, что в Git Bash доступна команда `jq` или `python3`.
+Настройте [Codex MCP](https://github.com/GuDaStudio/codexmcp), [Gemini MCP](https://github.com/GuDaStudio/geminimcp) или оба сервиса. Для установки в macOS и Linux нужен [jq](https://jqlang.org/) (`brew install jq` или `apt install jq`). В Windows установите [Git for Windows](https://git-scm.com/downloads/win) и убедитесь, что в Git Bash доступна команда `jq` или `python3`.
 
 Попросите Claude Code проверить и установить хук из https://github.com/Boulea7/claude-session-sync или клонируйте репозиторий и выполните команду установки для своей системы.
 
